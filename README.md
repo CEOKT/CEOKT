@@ -1,21 +1,29 @@
-# Hi, I'm Cemilcem Oktay 👋
+# Cemilcem Oktay
 
-**Computer Engineering Graduate | Mobile Developer | Open Source Contributor**
+Junior mobile and full-stack developer working in **React Native, TypeScript and Node.js**.
+Computer Engineering graduate, İskenderun Technical University (2026).
 
-I'm a software developer focused on building mobile applications and practical AI-powered products. I'm currently expanding my open-source experience by contributing to projects I use and learn from.
+I built **[Normo](https://normoapp.com)** on my own, from idea to Google Play and the App Store (Türkiye): a bilingual sleep, energy and habit-tracking app with a React Native (Expo) client, a Node.js/Express and PostgreSQL backend, RevenueCat subscriptions, a Gemini-powered planning feature, and native Kotlin and Swift modules for overnight sleep tracking.
 
-### 🛠️ Tech Stack
+I'm open to junior React Native, frontend or full-stack roles in Türkiye, remote, or in Germany.
 
-- **Mobile & Web:** React Native, Expo, TypeScript, Node.js, React, Tailwind CSS
-- **AI & Data:** Python, FastAPI, ChromaDB, RAG Pipelines, Google Gemini, Local LLMs
-- **Other:** Unity 3D, C#, SQLite, Firebase
+## Projects
 
-### 🌱 Open Source
+| Project | What it is | Stack |
+|---|---|---|
+| **[Normo](https://normoapp.com)** | Sleep, energy and habit tracking, live on Google Play and the App Store (TR). The app code is private; selected production modules are in **[normo-showcase](https://github.com/CEOKT/normo-showcase)**. | React Native, Expo, TypeScript, Node.js, PostgreSQL, Kotlin, Swift |
+| **[LipPY](https://github.com/CEOKT/LipPY)** | Turkish audio-visual speech recognition, built as a team of two. The audio-visual model reached a 24.7% phoneme error rate vs 31.2% for audio-only Whisper. | PyTorch, FastAPI, React, WebSockets |
+| **[Destifo](https://github.com/CEOKT/destifo-marketplace)** | Graduation project: an e-commerce platform where every purchase donates to an NGO, with NGO and admin dashboards. | Node.js, Express, SQLite, Iyzico |
+| **[Samsung TV Channel Manager](https://github.com/CEOKT/samsung-tv-channel-manager)** | Cleans and reorders Samsung (Tizen) TV channel lists exported over USB. | Python, SQLite |
 
-I'm actively getting involved in open source, with a focus on meaningful contributions such as bug fixes, tests, documentation improvements, and small features.
+## Tech
 
-### 📫 Contact
+- **Mobile and frontend:** React Native, Expo, React, TypeScript, Zustand, Vite, Tailwind CSS
+- **Backend:** Node.js, Express, PostgreSQL, SQLite, REST APIs, WebSockets, webhooks
+- **Native and tooling:** Kotlin, Swift, Jest, Sentry, EAS Build and Update, GitHub Actions
+- **Also:** Python, FastAPI, PyTorch, Google Gemini, RAG
 
-I'm open to junior software development opportunities, open-source collaboration, and interesting projects.
+## Contact
 
-- **Email:** [oktcemilcem@gmail.com](mailto:oktcemilcem@gmail.com)
+- Email: [oktcemilcem@gmail.com](mailto:oktcemilcem@gmail.com)
+- LinkedIn: [linkedin.com/in/cemilcemoktay](https://www.linkedin.com/in/cemilcemoktay)
